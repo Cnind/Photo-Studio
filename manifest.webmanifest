@@ -1,0 +1,18 @@
+{
+  "name": "Photo Studio",
+  "short_name": "Photo Studio",
+  "description": "Edit, enhance, remove objects and swap faces – all on your phone, offline.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1b1c1f",
+  "theme_color": "#1b1c1f",
+  "categories": ["photo", "graphics"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
